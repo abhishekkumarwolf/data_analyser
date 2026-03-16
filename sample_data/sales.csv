@@ -1,0 +1,11 @@
+Date,Region,Category,Sales,Profit
+2023-01-01,North,Electronics,1200,300
+2023-01-15,South,Furniture,800,100
+2023-02-05,North,Electronics,1500,400
+2023-02-18,East,Clothing,600,150
+2023-03-10,West,Electronics,2000,600
+2023-03-25,West,Furniture,900,120
+2023-04-02,South,Clothing,700,180
+2023-04-20,East,Electronics,1800,450
+2023-05-12,North,Clothing,500,100
+2023-05-28,West,Clothing,950,250
