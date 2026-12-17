@@ -48,8 +48,7 @@ The backend handles CSV parsing, SQL generation, chart planning, and LLM communi
 4. **Configure your Environment Variables:**
    Create a `.env` file inside the `backend` folder and add your Gemini API Key(s). To bypass free-tier rate limits, you can add multiple keys separated by commas.
    ```env
-   # backend/.env
-   GEMINI_API_KEY="AIzaSyYourFirstKeyHere...,AIzaSyYourSecondKeyHere..."
+   # backend/.env."
    ```
 
 5. **Start the API Server:**
